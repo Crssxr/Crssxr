@@ -1,5 +1,15 @@
 ## Ola mushashos q tal andan? 👋
 
+Pues aquí estaré subiendo codes del src de Ris, algunos módulos básicos por si los necesitan.
+
+-⌨️ codeando...
+
+-💬 pensando ando...
+
+
+## Viajando...
+<img width="4096" height="3072" alt="IMG_20251220_120150" src="https://github.com/user-attachments/assets/4f763315-412a-4cd8-9353-3ea7d4f731c0" />
+
 
 <!--
 **Crssxr/Crssxr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
