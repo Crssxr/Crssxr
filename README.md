@@ -1,4 +1,5 @@
-## Hi there 👋
+## Ola mushashos q tal andan? 👋
+
 
 <!--
 **Crssxr/Crssxr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
